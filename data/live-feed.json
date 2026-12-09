@@ -7,7 +7,7 @@
     "statusUrl": "https://github.com/django-commons/django-push-notifications/pull/826",
     "timestamp": "2026-11-09T02:22:21Z",
     "relativeTime": "Nov 9",
-    "eventType": "AuthoredPullRequestMerge",
+    "eventType": "PullRequestEvent",
     "selectionReason": "recent merged pull request",
     "workKey": "django-commons/django-push-notifications#826",
     "mergedAt": "2026-11-09T02:22:21Z",
